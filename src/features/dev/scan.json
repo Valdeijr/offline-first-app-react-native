@@ -1,0 +1,16 @@
+{
+  "areaDescription": "DVT230314 - RAIZEN VRO - E2G - SE 13,8KV",
+  "areaNumber": "CGT",
+  "clientName": "RAIZEN VALE DO ROSARIO",
+  "column": 2,
+  "managerId": 3134,
+  "norm": "ABNT NBR IEC 61439-1/2",
+  "os": 5677,
+  "panelType": "CCM",
+  "product": 14602,
+  "productDescription": "SUBESTACAO UNITARIA 13,8KV",
+  "projectDescription": "UT-CGT-CM-CCM07 - 440V",
+  "projectNumber": "DVT230314-DIT-E00-001",
+  "task": 5,
+  "totalPanels": 465
+}
