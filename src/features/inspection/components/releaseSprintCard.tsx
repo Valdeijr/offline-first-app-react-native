@@ -1,8 +1,8 @@
 import type { SprintFlag } from '@/core/types/sprintType'
 import { getSprintStatusColor } from '@/core/types/sprintType'
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { StyleSheet, Text, TouchableOpacity, type TouchableOpacityProps, View } from 'react-native'
 
 type ReleaseSprintCardProps = TouchableOpacityProps & {

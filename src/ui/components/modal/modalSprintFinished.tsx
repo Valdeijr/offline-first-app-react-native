@@ -1,6 +1,6 @@
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { modal } from '@/ui/themes/modal'
 import { router } from 'expo-router'
 import BadgeCheck from 'lucide-react-native/dist/esm/icons/badge-check'

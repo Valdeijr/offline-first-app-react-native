@@ -1,5 +1,5 @@
+import { fonts } from '@/ui/themes/Fonts'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
 import ChevronDown from 'lucide-react-native/dist/esm/icons/chevron-down'
 import React, { useState } from 'react'
 import { FlatList, Modal, Pressable, StyleSheet, Text, TouchableOpacity, View, type ViewStyle } from 'react-native'

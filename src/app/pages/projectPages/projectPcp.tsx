@@ -5,9 +5,9 @@ import { InspectionSection } from '@/ui/components/sections/inspectionSection'
 import { StatusColumnSection } from '@/ui/components/sections/statusColumnSection'
 import { CurrentInspection } from '@/ui/components/tables/currentInspection'
 
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { useEffect, useState } from 'react'
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 

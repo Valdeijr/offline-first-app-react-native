@@ -1,9 +1,9 @@
 import type { Collaborator } from '@/core/types/collaboratorType'
 import type { QRCodeData } from '@/core/types/qrCodeType'
 import { CollaboratorRepository } from '@/infra/database/repositories/CollaboratorRepository'
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { useEffect, useState } from 'react'
 import { StyleSheet, Text } from 'react-native'
 

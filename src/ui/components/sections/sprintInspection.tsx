@@ -4,8 +4,8 @@ import { useInspectionStore } from '@/infra/store/useInspectionStore'
 import { SprintSection } from '@/ui/components/sections/sprintSection'
 import { CurrentInspection } from '@/ui/components/tables/currentInspection'
 
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { geometries } from '@/ui/themes/geometries'
 import { useEffect, useState } from 'react'
 import { StyleSheet, View } from 'react-native'
 

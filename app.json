@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "dtvcq",
-    "slug": "dtvcq",
+    "name": "offline-first",
+    "slug": "offline-first",
     "version": "1.0.6",
     "orientation": "portrait",
     "icon": "./public/icon.png",
-    "scheme": "dtvcq",
+    "scheme": "offline-first",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
@@ -21,7 +21,7 @@
         "foregroundImage": "./public/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.dtvcq",
+      "package": "com.kgbrusso.offlinefirst",
       "permissions": [
         "CAMERA",
         "INTERNET",

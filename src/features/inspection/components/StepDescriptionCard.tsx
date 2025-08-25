@@ -1,9 +1,9 @@
 import { type Step, getStepStatusColor } from '@/core/types/stepType'
 import { StepPendencySection } from '@/ui/components/sections/stepPendencySection'
 import { StepReportSection } from '@/ui/components/sections/stepReportSection'
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { useState } from 'react'
 import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 

@@ -1,8 +1,8 @@
 import { type Pendency, getPendencyStatusLabel } from '@/core/types/pendencyType'
 import { type Step, getStepStatusColor, getStepStatusLabel } from '@/core/types/stepType'
 import { StepRepository } from '@/infra/database/repositories/StepRepository'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { geometries } from '@/ui/themes/geometries'
 import { useEffect, useState } from 'react'
 import { StyleSheet, Text, TouchableOpacity, type TouchableOpacityProps, View } from 'react-native'
 

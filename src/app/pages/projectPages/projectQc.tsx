@@ -2,9 +2,9 @@ import { SprintHeader } from '@/ui/components/headers/sprintHeader'
 import { SprintInspection } from '@/ui/components/sections/sprintInspection'
 import { SprintPendencySection } from '@/ui/components/sections/sprintPendencySection'
 
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { useState } from 'react'
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 

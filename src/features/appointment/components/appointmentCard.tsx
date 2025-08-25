@@ -1,7 +1,7 @@
 import { useUserStore } from '@/infra/store/useUserStore'
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { useFocusEffect } from 'expo-router'
 import CirclePause from 'lucide-react-native/dist/esm/icons/circle-pause'
 

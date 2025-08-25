@@ -1,8 +1,8 @@
 import NotificationHeader from '@/ui/components/headers/notificationHeader'
 import { NotificationSection } from '@/ui/components/sections/notificationSection'
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { FlatList, StyleSheet, Text, View } from 'react-native'
 
 export default function NotificationScreen() {

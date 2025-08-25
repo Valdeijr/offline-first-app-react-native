@@ -1,5 +1,5 @@
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { geometries } from '@/ui/themes/geometries'
 import { type DimensionValue, StyleSheet, Text, TextInput, type TextInputProps, View } from 'react-native'
 
 type PendencyInputProps = TextInputProps & {

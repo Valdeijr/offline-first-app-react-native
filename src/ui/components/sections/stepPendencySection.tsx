@@ -3,7 +3,7 @@ import { useStepController } from '@/features/inspection/hooks/useStepController
 import { PendencyPickPhoto } from '@/features/take-photos/components/pendencyPickPhoto'
 import { useInspectionStore } from '@/infra/store/useInspectionStore'
 import { usePhotoStore } from '@/infra/store/usePhotoStore'
-import { geometries } from '@/ui/themes/geometries'
+import { geometries } from '@/ui/themes/Geometries'
 import { useEffect, useState } from 'react'
 import { Alert, StyleSheet, View } from 'react-native'
 import { ButtonCircleOption } from '../buttons/buttonCircleOption'

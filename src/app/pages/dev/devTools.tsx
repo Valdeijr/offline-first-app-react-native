@@ -3,8 +3,8 @@ import { useAdapterTest } from '@/features/dev/useAdapterTest'
 import { realmFileLocate, resetRealm } from '@/infra/database/realm'
 import { useSprintStore } from '@/infra/store/useSprintStore'
 import { SyncService } from '@/infra/sync/syncService'
-import { ButtonGreen } from '@/ui/components/buttons/buttonGreen'
-import { geometries } from '@/ui/themes/geometries'
+import { ButtonGreen } from '@/ui/components/buttons/ButtonGreen'
+import { geometries } from '@/ui/themes/Geometries'
 import { Text, View } from 'react-native'
 
 export default function DevTools() {

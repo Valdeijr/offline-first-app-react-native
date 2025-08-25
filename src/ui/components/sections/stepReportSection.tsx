@@ -1,7 +1,7 @@
 import type { Step, StepStatus } from '@/core/types/stepType'
 import { useStepController } from '@/features/inspection/hooks/useStepController'
 import { useInspectionStore } from '@/infra/store/useInspectionStore'
-import { geometries } from '@/ui/themes/geometries'
+import { geometries } from '@/ui/themes/Geometries'
 import { useEffect, useState } from 'react'
 import { StyleSheet, View } from 'react-native'
 import { ButtonCircleOption } from '../buttons/buttonCircleOption'

@@ -1,6 +1,6 @@
 import { AppointmentCardFinal } from '@/features/appointment/components/appointmentCardFinal'
+import { fonts } from '@/ui/themes/Fonts'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
 import { modal } from '@/ui/themes/modal'
 import Clock3 from 'lucide-react-native/dist/esm/icons/clock-3'
 import Mail from 'lucide-react-native/dist/esm/icons/mail'

@@ -1,6 +1,6 @@
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { router } from 'expo-router'
 import Bell from 'lucide-react-native/dist/esm/icons/bell'
 import ChevronLeft from 'lucide-react-native/dist/esm/icons/chevron-left'

@@ -1,5 +1,5 @@
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { geometries } from '@/ui/themes/geometries'
 import { StyleSheet, TextInput, type TextInputProps, View } from 'react-native'
 
 type LoginInputProps = TextInputProps & {

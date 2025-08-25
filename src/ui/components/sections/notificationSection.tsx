@@ -1,26 +1,25 @@
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
-import { StyleSheet, View, Text, TouchableOpacity } from 'react-native'
-import Trash2 from 'lucide-react-native/dist/esm/icons/trash-2'
 import dayjs from 'dayjs'
 import timezone from 'dayjs/plugin/timezone'
 import utc from 'dayjs/plugin/utc'
+import Trash2 from 'lucide-react-native/dist/esm/icons/trash-2'
+import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 
 dayjs.extend(utc)
 dayjs.extend(timezone)
 
 interface Notification {
-  id: string;
-  message: string;
+  id: string
+  message: string
 }
 
 interface NotificationProps {
-  notifications: Notification[];
+  notifications: Notification[]
 }
 
 export function NotificationSection({ notifications }: NotificationProps) {
-
   const handleDelete = async () => {
     console.log('Notificação deletada')
   }
@@ -29,7 +28,7 @@ export function NotificationSection({ notifications }: NotificationProps) {
 
   return (
     <View>
-      {notifications.map((notification) => (
+      {notifications.map(notification => (
         <View key={notification.id}>
           <View>
             <Text style={local.dateTimeText}>{dateTime}</Text>

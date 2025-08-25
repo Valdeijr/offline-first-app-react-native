@@ -1,10 +1,10 @@
-import { ButtonGreen } from '@/ui/components/buttons/buttonGreen'
-import { geometries } from '@/ui/themes/geometries'
+import { ButtonGreen } from '@/ui/components/buttons/ButtonGreen'
+import { geometries } from '@/ui/themes/Geometries'
 import { CameraView } from 'expo-camera'
 import { Modal, type ModalProps, StyleSheet, View } from 'react-native'
 
+import { fonts } from '@/ui/themes/Fonts'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
 
 import Scan from 'lucide-react-native/dist/esm/icons/scan'
 import { useCallback, useEffect, useState } from 'react'

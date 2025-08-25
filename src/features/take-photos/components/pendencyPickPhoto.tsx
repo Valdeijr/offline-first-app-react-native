@@ -1,8 +1,8 @@
 import { useInspectionStore } from '@/infra/store/useInspectionStore'
 import { usePhotoStore } from '@/infra/store/usePhotoStore'
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import CirclePlus from 'lucide-react-native/dist/esm/icons/circle-plus'
 import { useState } from 'react'
 import {

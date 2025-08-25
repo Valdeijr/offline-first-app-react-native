@@ -1,6 +1,6 @@
+import { fonts } from '@/ui/themes/Fonts'
+import { geometries } from '@/ui/themes/Geometries'
 import { color } from '@/ui/themes/colors'
-import { fonts } from '@/ui/themes/fonts'
-import { geometries } from '@/ui/themes/geometries'
 import { StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 import { BaseHeader } from './baseHeader'
 
